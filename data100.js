@@ -2,7 +2,7 @@
 const fs =require("fs")
 const addPerson =(id , fname , lname , age , city ) => {
     const allData= loadInfo()
-    console.log("before push:",allData)
+    
 
     allData.push({
         id:id,
@@ -11,7 +11,7 @@ const addPerson =(id , fname , lname , age , city ) => {
         age:age,
         city:city
     })
-    console.log("after push",allData)
+   
    saveData(allData)
 
 }
